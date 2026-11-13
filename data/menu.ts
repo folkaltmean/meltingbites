@@ -1,5 +1,5 @@
 // Menu for /menu — source: shop's menu board + "LINE FOLK .xlsx" v4 (22 Oct 2026).
-// Same data as the A3 menu v2 (27 Oct 2026). Never add a price that the shop has not confirmed.
+// Same data as the A3 menu v2 (27 Oct 2026); prices updated 13 Nov 2026 from the shop (Jelena via Folk). Never add a price that the shop has not confirmed.
 
 export type Branch = "rawai" | "chalong";
 
@@ -60,20 +60,20 @@ export const MENU: MenuSection[] = [
     title: "Cookies",
     intro: "Every cookie is 150 g, baked fresh daily.",
     items: [
-      { id: "daisy", name: "Daisy", price: 150, description: "Classic chocolate chip dough. No filling needed.", image: img("daisy"), branches: BOTH, bestSeller: true },
-      { id: "ruby", name: "Ruby", price: 150, description: "Red velvet, white chocolate, berry jam and cream cheese ganache.", image: img("ruby"), branches: BOTH, bestSeller: true },
-      { id: "bella", name: "Bella", price: 150, description: "Filled with Nutella, finished with chocolate.", image: img("bella"), branches: BOTH, bestSeller: true, nuts: true },
-      { id: "ferrero", name: "Ferrero", price: 190, description: "Chocolate dough, a whole Ferrero Rocher inside, hazelnut on top.", image: img("ferrero"), branches: BOTH, nuts: true },
-      { id: "sultan", name: "Sultan", price: 180, description: "Dubai-inspired. Pistachio cream and kataifi in a dark chocolate dough.", image: img("sultan"), branches: BOTH, nuts: true },
-      { id: "gigi", name: "Gigi", price: 160, description: "Kinder Bueno pieces and Nutella ganache inside.", image: img("gigi"), branches: BOTH, nuts: true },
-      { id: "gloria", name: "Gloria", price: 160, description: "Oats, walnuts, raisins and chocolate.", image: img("gloria"), branches: BOTH, nuts: true, glutenFree: true },
-      { id: "bianca", name: "Bianca", price: 150, description: "Double chocolate, dark and perfectly balanced.", image: img("bianca"), branches: BOTH },
-      { id: "leni", name: "Leni", price: 150, description: "White chocolate and lemon zest, topped with lemon curd.", image: img("leni"), branches: BOTH },
-      { id: "oreo", name: "Oreo", price: 150, description: "Chocolate chip dough loaded with Oreo pieces.", image: img("oreo"), branches: BOTH },
-      { id: "lucy", name: "Lucy", price: 150, description: "Filled with Biscoff, topped with a Lotus biscuit.", image: img("lucy"), branches: BOTH },
-      { id: "carmen", name: "Carmen", price: 150, description: "Chocolate dough with a gooey salted caramel centre.", image: img("carmen"), branches: BOTH },
-      { id: "betty", name: "Betty", price: 150, description: "White chocolate, cream cheese and strawberry.", image: img("betty"), branches: BOTH },
-      { id: "nikki", name: "Nikki", price: 150, description: "Homemade peanut butter and caramel, generously filled.", image: img("nikki"), branches: BOTH, nuts: true },
+      { id: "daisy", name: "Daisy", price: 170, description: "Classic chocolate chip dough. No filling needed.", image: img("daisy"), branches: BOTH, bestSeller: true },
+      { id: "ruby", name: "Ruby", price: 170, description: "Red velvet, white chocolate, berry jam and cream cheese ganache.", image: img("ruby"), branches: BOTH, bestSeller: true },
+      { id: "bella", name: "Bella", price: 170, description: "Filled with Nutella, finished with chocolate.", image: img("bella"), branches: BOTH, bestSeller: true, nuts: true },
+      { id: "ferrero", name: "Ferrero", price: 200, description: "Chocolate dough, a whole Ferrero Rocher inside, hazelnut on top.", image: img("ferrero"), branches: BOTH, nuts: true },
+      { id: "sultan", name: "Sultan", price: 200, description: "Dubai-inspired. Pistachio cream and kataifi in a dark chocolate dough.", image: img("sultan"), branches: BOTH, nuts: true },
+      { id: "gigi", name: "Gigi", price: 190, description: "Kinder Bueno pieces and Nutella ganache inside.", image: img("gigi"), branches: BOTH, nuts: true },
+      { id: "gloria", name: "Gloria", price: 180, description: "Oats, walnuts, raisins and chocolate.", image: img("gloria"), branches: BOTH, nuts: true, glutenFree: true },
+      { id: "bianca", name: "Bianca", price: 170, description: "Double chocolate, dark and perfectly balanced.", image: img("bianca"), branches: BOTH },
+      { id: "leni", name: "Leni", price: 170, description: "White chocolate and lemon zest, topped with lemon curd.", image: img("leni"), branches: BOTH },
+      { id: "oreo", name: "Oreo", price: 170, description: "Chocolate chip dough loaded with Oreo pieces.", image: img("oreo"), branches: BOTH },
+      { id: "lucy", name: "Lucy", price: 170, description: "Filled with Biscoff, topped with a Lotus biscuit.", image: img("lucy"), branches: BOTH },
+      { id: "carmen", name: "Carmen", price: 170, description: "Chocolate dough with a gooey salted caramel centre.", image: img("carmen"), branches: BOTH },
+      { id: "betty", name: "Betty", price: 170, description: "White chocolate, cream cheese and strawberry.", image: img("betty"), branches: BOTH },
+      { id: "nikki", name: "Nikki", price: 170, description: "Homemade peanut butter and caramel, generously filled.", image: img("nikki"), branches: BOTH, nuts: true },
       { id: "bite-box", name: "Bite Box", price: 170, description: "150 g mini chocolate chip cookies with any sauce as a dip.", image: img("bite-box"), branches: BOTH },
     ],
   },
@@ -100,8 +100,8 @@ export const MENU: MenuSection[] = [
     id: "brownies",
     title: "Brownies",
     items: [
-      { id: "original-brownie", name: "Original", price: 130, description: "Fudgy, full of chocolate, made with lots of butter.", image: img("brownie"), branches: BOTH },
-      { id: "blondie", name: "Blondie", price: 130, description: "The white version. Caramelised and rich in every bite.", image: img("blondie"), branches: BOTH },
+      { id: "original-brownie", name: "Original", price: 160, description: "Fudgy, full of chocolate, made with lots of butter.", image: img("brownie"), branches: BOTH },
+      { id: "blondie", name: "Blondie", price: 160, description: "The white version. Caramelised and rich in every bite.", image: img("blondie"), branches: BOTH },
     ],
   },
   {
