@@ -74,7 +74,7 @@ export const MENU: MenuSection[] = [
       { id: "carmen", name: "Carmen", price: 170, description: "Chocolate dough with a gooey salted caramel centre.", image: img("carmen"), branches: BOTH },
       { id: "betty", name: "Betty", price: 170, description: "White chocolate, cream cheese and strawberry.", image: img("betty"), branches: BOTH },
       { id: "nikki", name: "Nikki", price: 170, description: "Homemade peanut butter and caramel, generously filled.", image: img("nikki"), branches: BOTH, nuts: true },
-      { id: "bite-box", name: "Bite Box", price: 170, description: "150 g mini chocolate chip cookies with any sauce as a dip.", image: img("bite-box"), branches: BOTH },
+      { id: "bite-box", name: "Bite Box", price: 190, description: "150 g mini chocolate chip cookies with any sauce as a dip.", image: img("bite-box"), branches: BOTH },
     ],
   },
   {
@@ -82,9 +82,9 @@ export const MENU: MenuSection[] = [
     title: "Sundaes",
     intro: "Soft serve, three ways. Every base includes 1 sauce and 1 crunch.",
     items: [
-      { id: "cookie-soft-serve", name: "Cookie + Soft Serve", price: 160, description: "Warm chocolate chip cookie with a swirl of soft serve.", image: img("cookie-soft-serve"), branches: ["rawai"], note: "Must try" },
-      { id: "brownie-soft-serve", name: "Brownie + Soft Serve", price: 180, description: "Our Original Brownie with a swirl of soft serve.", image: img("brownie-soft-serve"), branches: ["rawai"] },
-      { id: "soft-serve-cup", name: "Soft Serve Cup", price: 120, description: "Two swirls of creamy soft serve.", image: img("soft-serve-cup"), branches: ["rawai"] },
+      { id: "cookie-soft-serve", name: "Cookie + Soft Serve", price: 180, description: "Warm chocolate chip cookie with a swirl of soft serve.", image: img("cookie-soft-serve"), branches: ["rawai"], note: "Must try" },
+      { id: "brownie-soft-serve", name: "Brownie + Soft Serve", price: 200, description: "Our Original Brownie with a swirl of soft serve.", image: img("brownie-soft-serve"), branches: ["rawai"] },
+      { id: "soft-serve-cup", name: "Soft Serve Cup", price: 140, description: "Two swirls of creamy soft serve.", image: img("soft-serve-cup"), branches: ["rawai"] },
     ],
   },
   {
