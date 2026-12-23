@@ -54,14 +54,11 @@ export function OpenBadge({ shop }: { shop: Shop }) {
     return () => window.clearInterval(id);
   }, [shop]);
 
-  if (open === null) return null;
+  // Only say something when the shop is open; outside hours show nothing (Folk, 23 Dec).
+  if (!open) return null;
   return (
-    <span
-      className={`inline-flex h-6 items-center rounded-full px-2.5 text-[11px] font-extrabold uppercase leading-none tracking-wide ${
-        open ? "bg-grab text-white" : "bg-ink/10 text-ink/70"
-      }`}
-    >
-      {open ? "Open now" : "Closed"}
+    <span className="inline-flex h-6 items-center rounded-full bg-grab px-2.5 text-[11px] font-extrabold uppercase leading-none tracking-wide text-white">
+      Open now
     </span>
   );
 }
